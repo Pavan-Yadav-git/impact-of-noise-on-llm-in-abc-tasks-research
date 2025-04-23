@@ -1,0 +1,15 @@
+azure-ai-inference
+python-dotenv
+langchain
+langchain-community
+langchain-aws
+langchain-postgres
+docx2pdf>=0.1.8
+pypdf
+PyMuPDF
+streamlit
+matplotlib
+asyncio
+openai
+seaborn
+azure
